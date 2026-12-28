@@ -28,7 +28,7 @@
     />
     <link rel="icon" href="assets/cup.webp" /><link
       rel="stylesheet"
-      href="style.css"
+      href="style.css?v=results"
     />
   </head>
   <body>
@@ -177,19 +177,35 @@
           ><div id="collection"></div
         ></div>
       </section>
-      <section id="resultados"
-        ><label>03 / Resultados</label><h2>O efeito do emoji.</h2>
-        <div class="metrics"
-          ><div><strong>630 mi</strong>de impressões</div
-          ><div
-            ><strong>62%</strong>de conversão, frente a 40%<br />
-            na média do setor</div
-          ><div><strong>+5,2%</strong>em volume para os parceiros</div></div
-        >
-        <p>Dados apresentados no filme da campanha.</p>
-        <button class="watch"
-          ><b></b>Assistir ao filme <small>02:03</small></button
-        >
+      <section id="resultados" aria-labelledby="impact-title">
+        <div class="impact-heading">
+          <span class="impact-label">03 / Resultados</span>
+          <h2 id="impact-title">O efeito do emoji.</h2>
+          <div class="impact-art" aria-hidden="true">
+            <img src="assets/cup.webp" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="metrics">
+          <div>
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.6"/></svg>Visibilidade</h3>
+            <strong>630 mi</strong>
+            <span>Impressões da campanha</span>
+          </div>
+          <div>
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 9 13 5-6 2-2 6zM4 4l2 2M10 1v4M1 10h4M16 4l-2 2M4 16l2-2"/></svg>Conversão</h3>
+            <strong>62%</strong>
+            <span>Média do setor de 40%</span>
+          </div>
+          <div>
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 18 7-7 4 4 9-10M14 5h8v8"/></svg>Volume</h3>
+            <strong>+5,2%</strong>
+            <span>Crescimento para os parceiros</span>
+          </div>
+        </div>
+        <div class="impact-source">
+          <p>Dados apresentados no filme da campanha.</p>
+          <button class="watch"><b></b>Assistir ao filme <small>02:03</small></button>
+        </div>
       </section></main
     >
     <footer
