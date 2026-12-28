@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.gif binary
+*.woff2 binary
+*.mp4 binary
+scene.js linguist-generated=true

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>The Emoji Coke! — Coca-Cola</title>
+    <meta property="og:title" content="The Emoji Coke!" />
+    <meta
+      property="og:description"
+      content="Gire o copo em 3D e descubra seis combos de emojis. Projeto independente de portfólio."
+    />
+    <meta
+      property="og:image"
+      content="https://scap-bl0doo.github.io/the-emoji-coke/docs/cover.png"
+    />
+    <meta
+      property="og:url"
+      content="https://scap-bl0doo.github.io/the-emoji-coke/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="Do teclado para a vida real. Conheça a campanha The Emoji Coke!, gire o copo 3D e explore os combos de emojis."
+    />
+    <link rel="icon" href="assets/cup.webp" /><link
+      rel="stylesheet"
+      href="style.css"
+    />
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M12 3v18m-8-8 8 8 8-8" />
+      </symbol>
+    </svg>
+    <main>
+      <section id="inicio">
+        <header>
+          <a href="#inicio"
+            ><img
+              width="138"
+              src="data:image/png;base64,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"
+              alt="Coca-Cola"
+          /></a>
+          <nav id="links"
+            ><a href="#ideia">A ideia</a><a href="#combos">Combos</a
+            ><a href="#resultados">Resultados</a></nav
+          >
+          <button id="share"
+            >Compartilhar
+            <svg viewBox="0 0 24 24"><path d="M7 17 18 6M6 6h12v12" /></svg
+          ></button>
+          <button
+            id="menu"
+            aria-label="Menu"
+            aria-controls="links"
+            aria-expanded="false"
+            >☰</button
+          >
+        </header>
+        <div class="hero">
+          <div class="copy">
+            <h1
+              ><span
+                >The Emoji<svg viewBox="0 0 38 24">
+                  <path d="M3 2Q13 16 32 18Q23 12 23 2" /></svg></span
+              ><strong>Coke<i>!</i></strong></h1
+            >
+            <p
+              >O emoji que saiu do teclado e virou um copo de Coca-Cola de
+              verdade.</p
+            >
+            <button class="watch"
+              ><b></b>Assistir ao filme <small>02:03</small></button
+            >
+          </div>
+          <div class="visual">
+            <div class="dots"></div><div class="orbit"></div
+            ><div class="orbit second"></div> <div class="spark one"></div
+            ><div class="spark two"></div><div class="spark three"></div>
+            <div class="shade"></div>
+            <div
+              id="model"
+              tabindex="0"
+              role="group"
+              aria-label="Copo 3D. Arraste ou use as setas para girar."
+              ><img
+                src="assets/cup.webp"
+                alt="Copo branco com faixa vermelha em relevo e canudo dobrado"
+            /></div>
+          </div>
+        </div>
+        <div class="bottom"
+          ><a href="#ideia"
+            ><span
+              ><svg><use href="#arrow" /></svg></span
+            >Role para explorar</a
+          >
+          <div class="hint"
+            ><svg viewBox="0 0 36 24">
+              <path d="M9 6C-5 8 1 18 18 18S41 8 27 6M13 13l5 5-5 5" /></svg
+            >Arraste para girar</div
+          >
+          <button id="pause" aria-label="Pausar animações">Ⅱ</button></div
+        >
+      </section>
+      <section class="chapter" id="ideia">
+        <div class="media">
+          <video
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            controls
+            src="assets/clip16.mp4"
+            aria-label="Trecho do filme da campanha"
+          ></video>
+          <div id="reels"
+            ><button aria-pressed="true" data-time="16">O emoji</button
+            ><button aria-pressed="false" data-time="74">Na rua</button
+            ><button aria-pressed="false" data-time="84"
+              >No teclado</button
+            ></div
+          ></div
+        >
+        <div
+          ><label>01 / A ideia</label><h2>Do teclado<br />para a rua.</h2
+          ><p
+            >Um copo branco, uma faixa vermelha e um canudo dobrado. Você já
+            tinha visto esse desenho no teclado. E se pudesse segurá-lo?</p
+          ><p
+            >A Coca-Cola recriou o emoji 🥤 como um copo de verdade, com o logo
+            em relevo. Ele chegou aos restaurantes e cinemas do Oriente
+            Médio.</p
+          ></div
+        >
+      </section>
+
+      <section id="combos">
+        <div class="game">
+          <div class="board">
+            <label>02 / Combos</label><h2>Decifre <br />o combo!</h2>
+            <p
+              >Escolha a Coca-Cola e mais dois emojis. A ordem é livre. Toque de
+              novo para trocar um item.</p
+            >
+            <div id="slots" aria-label="Seu palpite"></div>
+            <div id="keys" aria-label="Teclado de emojis"></div>
+            <div class="actions"
+              ><button id="hint">Ver dica</button
+              ><button id="clear">Limpar</button></div
+            >
+            <p id="status" role="status"></p>
+          </div>
+          <div class="prize">
+            <div id="stage" aria-label="Prévia 3D do combo"
+              ><div class="dots"></div><div class="orbit"></div
+              ><div class="shade"></div><div id="fallback"></div
+            ></div>
+            <div id="ticket" hidden>
+              <div class="brand"><img alt="" id="brandLogo" /></div>
+              <div class="details"
+                ><small>CUPOM DEMONSTRATIVO</small><strong id="partner"></strong
+                ><span id="meal"></span><span id="place"></span><b id="code"></b
+                ><small>Sem validade para retirada real.</small></div
+              >
+            </div>
+            <button id="again" hidden>Jogar de novo ↻</button>
+          </div>
+        </div>
+        <div class="album"
+          ><h3>Meus cupons <span id="count"></span></h3
+          ><div id="collection"></div
+        ></div>
+      </section>
+      <section id="resultados"
+        ><label>03 / Resultados</label><h2>O efeito do emoji.</h2>
+        <div class="metrics"
+          ><div><strong>630 mi</strong>de impressões</div
+          ><div
+            ><strong>62%</strong>de conversão, frente a 40%<br />
+            na média do setor</div
+          ><div><strong>+5,2%</strong>em volume para os parceiros</div></div
+        >
+        <p>Dados apresentados no filme da campanha.</p>
+        <button class="watch"
+          ><b></b>Assistir ao filme <small>02:03</small></button
+        >
+      </section></main
+    >
+    <footer
+      ><img src="assets/logo.png" width="104" alt="Coca-Cola" /><span
+        >Projeto independente de portfólio</span
+      ><a href="#inicio">Voltar ao topo ↑</a></footer
+    >
+    <dialog
+      ><button aria-label="Fechar filme">×</button
+      ><video
+        controls
+        playsinline
+        preload="none"
+        poster="assets/poster.webp"
+        src="assets/case.mp4"
+      ></video
+    ></dialog>
+    <div id="toast" role="status"></div>
+    <script src="app.js" defer></script
+    ><script src="game.js" defer></script
+    ><script src="scene.js" defer></script> </body
+></html>
