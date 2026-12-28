@@ -1,0 +1,93 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:03.45,Default,,0,0,0,,{\fad(65,60)\an7\pos(412,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 434 0 b 446 0 456 10 456 22 l 456 36 b 456 48 446 58 434 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:00.32,0:00:03.45,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Existem {\1c&H1404BE&}3.790 emojis{\1c&H221327&} oficiais.
+Dialogue: 0,0:00:05.15,0:00:07.65,Default,,0,0,0,,{\fad(65,60)\an7\pos(396,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 466 0 b 478 0 488 10 488 22 l 488 74 b 488 86 478 96 466 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:05.15,0:00:07.65,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}Mas nenhuma marca conseguiu
+Dialogue: 1,0:00:05.15,0:00:07.65,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}ter um só pra chamar de seu.
+Dialogue: 0,0:00:10.25,0:00:12.75,Default,,0,0,0,,{\fad(65,60)\an7\pos(453,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 352 0 b 364 0 374 10 374 22 l 374 36 b 374 48 364 58 352 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:10.25,0:00:12.75,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Sobrou {\1c&H1404BE&}um único emoji{\1c&H221327&}
+Dialogue: 0,0:00:12.85,0:00:15.58,Default,,0,0,0,,{\fad(65,60)\an7\pos(431,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 396 0 b 408 0 418 10 418 22 l 418 36 b 418 48 408 58 396 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:12.85,0:00:15.58,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}pra todos os refrigerantes.
+Dialogue: 0,0:00:16.06,0:00:17.44,Default,,0,0,0,,{\fad(65,60)\an7\pos(439,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 380 0 b 392 0 402 10 402 22 l 402 36 b 402 48 392 58 380 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:16.06,0:00:17.44,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Já sei o que você pensou.
+Dialogue: 0,0:00:17.56,0:00:19.96,Default,,0,0,0,,{\fad(65,60)\an7\pos(442,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 374 0 b 386 0 396 10 396 22 l 396 74 b 396 86 386 96 374 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:17.56,0:00:19.96,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}A gente deixou o {\1c&H1404BE&}emoji{\1c&H221327&}
+Dialogue: 1,0:00:17.56,0:00:19.96,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}com a cara da Coca-Cola.
+Dialogue: 0,0:00:20.48,0:00:21.60,Default,,0,0,0,,{\fad(65,60)\an7\pos(546,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 166 0 b 178 0 188 10 188 22 l 188 36 b 188 48 178 58 166 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:20.48,0:00:21.60,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}{\1c&H1404BE&}Que nada!{\1c&H221327&}
+Dialogue: 0,0:00:21.68,0:00:24.13,Default,,0,0,0,,{\fad(65,60)\an7\pos(423,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 412 0 b 424 0 434 10 434 22 l 434 74 b 434 86 424 96 412 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:21.68,0:00:24.13,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}A gente deixou a {\1c&H1404BE&}Coca-Cola{\1c&H221327&}
+Dialogue: 1,0:00:21.68,0:00:24.13,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}com a cara do emoji.
+Dialogue: 0,0:00:28.22,0:00:30.32,Default,,0,0,0,,{\fad(65,60)\an7\pos(395,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 468 0 b 480 0 490 10 490 22 l 490 36 b 490 48 480 58 468 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:28.22,0:00:30.32,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Um copo especial da {\1c&H1404BE&}Coca-Cola{\1c&H221327&},
+Dialogue: 0,0:00:30.46,0:00:33.29,Default,,0,0,0,,{\fad(65,60)\an7\pos(412,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 434 0 b 446 0 456 10 456 22 l 456 74 b 456 86 446 96 434 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:30.46,0:00:33.29,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}feito por engenharia reversa
+Dialogue: 1,0:00:30.46,0:00:33.29,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}pra ficar igualzinho ao emoji.
+Dialogue: 0,0:00:33.96,0:00:35.48,Default,,0,0,0,,{\fad(65,60)\an7\pos(416,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 426 0 b 438 0 448 10 448 22 l 448 36 b 448 48 438 58 426 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:33.96,0:00:35.48,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}E assim, o emoji virou {\1c&H1404BE&}nosso{\1c&H221327&}.
+Dialogue: 0,0:00:38.04,0:00:39.26,Default,,0,0,0,,{\fad(65,60)\an7\pos(557,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 144 0 b 156 0 166 10 166 22 l 166 36 b 166 48 156 58 144 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:38.04,0:00:39.26,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Eu sabia!
+Dialogue: 0,0:00:39.28,0:00:40.12,Default,,0,0,0,,{\fad(65,60)\an7\pos(531,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 196 0 b 208 0 218 10 218 22 l 218 36 b 218 48 208 58 196 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:39.28,0:00:40.12,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}É {\1c&H1404BE&}Coca-Cola!{\1c&H221327&}
+Dialogue: 0,0:00:40.14,0:00:41.49,Default,,0,0,0,,{\fad(65,60)\an7\pos(463,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 332 0 b 344 0 354 10 354 22 l 354 36 b 354 48 344 58 332 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:40.14,0:00:41.49,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}É igualzinho ao emoji!
+Dialogue: 0,0:00:41.51,0:00:43.11,Default,,0,0,0,,{\fad(65,60)\an7\pos(416,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 426 0 b 438 0 448 10 448 22 l 448 36 b 448 48 438 58 426 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:41.51,0:00:43.11,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Onde eu consigo um desses?
+Dialogue: 0,0:00:43.24,0:00:44.97,Default,,0,0,0,,{\fad(65,60)\an7\pos(526,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 206 0 b 218 0 228 10 228 22 l 228 36 b 228 48 218 58 206 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:43.24,0:00:44.97,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Tá, vamos lá.
+Dialogue: 0,0:00:45.24,0:00:47.87,Default,,0,0,0,,{\fad(65,60)\an7\pos(403,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 452 0 b 464 0 474 10 474 22 l 474 74 b 474 86 464 96 452 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:45.24,0:00:47.87,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}Viu nosso filme ou algum post
+Dialogue: 1,0:00:45.24,0:00:47.87,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}nas redes sociais?
+Dialogue: 0,0:00:47.98,0:00:51.46,Default,,0,0,0,,{\fad(65,60)\an7\pos(399,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 460 0 b 472 0 482 10 482 22 l 482 36 b 482 48 472 58 460 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:47.98,0:00:51.46,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Toque no {\1c&H1404BE&}link da bio{\1c&H221327&} pra jogar.
+Dialogue: 0,0:00:51.72,0:00:53.20,Default,,0,0,0,,{\fad(65,60)\an7\pos(422,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 414 0 b 426 0 436 10 436 22 l 436 36 b 436 48 426 58 414 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:51.72,0:00:53.20,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Digite o emoji da Coca-Cola
+Dialogue: 0,0:00:53.48,0:00:55.53,Default,,0,0,0,,{\fad(65,60)\an7\pos(399,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 460 0 b 472 0 482 10 482 22 l 482 36 b 482 48 472 58 460 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:00:53.48,0:00:55.53,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}e teste combinações de emojis.
+Dialogue: 0,0:01:02.31,0:01:04.59,Default,,0,0,0,,{\fad(65,60)\an7\pos(411,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 436 0 b 448 0 458 10 458 22 l 458 36 b 458 48 448 58 436 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:02.31,0:01:04.59,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}As combinações {\1c&H1404BE&}certas{\1c&H221327&}, claro.
+Dialogue: 0,0:01:05.28,0:01:07.44,Default,,0,0,0,,{\fad(65,60)\an7\pos(438,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 382 0 b 394 0 404 10 404 22 l 404 36 b 404 48 394 58 382 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:05.28,0:01:07.44,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Cada acerto libera {\1c&H1404BE&}o copo{\1c&H221327&}
+Dialogue: 0,0:01:07.45,0:01:09.89,Default,,0,0,0,,{\fad(65,60)\an7\pos(445,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 368 0 b 380 0 390 10 390 22 l 390 74 b 390 86 380 96 368 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:07.45,0:01:09.89,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}e uma oferta de refeição
+Dialogue: 1,0:01:07.45,0:01:09.89,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}pra você resgatar
+Dialogue: 0,0:01:09.90,0:01:12.64,Default,,0,0,0,,{\fad(65,60)\an7\pos(356,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 546 0 b 558 0 568 10 568 22 l 568 36 b 568 48 558 58 546 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:09.90,0:01:12.64,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}nos restaurantes e cinemas parceiros.
+Dialogue: 0,0:01:13.77,0:01:16.44,Default,,0,0,0,,{\fad(65,60)\an7\pos(411,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 436 0 b 448 0 458 10 458 22 l 458 36 b 458 48 448 58 436 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:13.77,0:01:16.44,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Foi assim que você conseguiu
+Dialogue: 0,0:01:16.50,0:01:19.92,Default,,0,0,0,,{\fad(65,60)\an7\pos(369,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 520 0 b 532 0 542 10 542 22 l 542 36 b 542 48 532 58 520 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:16.50,0:01:19.92,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}um dos {\1c&H1404BE&}10 mil copos{\1c&H221327&} promocionais.
+Dialogue: 0,0:01:22.28,0:01:25.45,Default,,0,0,0,,{\fad(65,60)\an7\pos(428,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 402 0 b 414 0 424 10 424 22 l 424 74 b 424 86 414 96 402 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:22.28,0:01:25.45,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}Agora, quem vê esse emoji
+Dialogue: 1,0:01:22.28,0:01:25.45,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}pensa em {\1c&H1404BE&}Coca-Cola{\1c&H221327&}.
+Dialogue: 0,0:01:25.54,0:01:29.76,Default,,0,0,0,,{\fad(65,60)\an7\pos(403,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 452 0 b 464 0 474 10 474 22 l 474 74 b 474 86 464 96 452 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:25.54,0:01:29.76,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}E foi assim que a marca entrou
+Dialogue: 1,0:01:25.54,0:01:29.76,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}no único {\1c&H1404BE&}teclado universal{\1c&H221327&}.
+Dialogue: 0,0:01:30.75,0:01:33.75,Default,,0,0,0,,{\fad(65,60)\an7\pos(409,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 440 0 b 452 0 462 10 462 22 l 462 36 b 462 48 452 58 440 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:30.75,0:01:33.75,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Bilhões de mensagens e posts
+Dialogue: 0,0:01:33.79,0:01:36.10,Default,,0,0,0,,{\fad(65,60)\an7\pos(396,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 466 0 b 478 0 488 10 488 22 l 488 36 b 488 48 478 58 466 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:33.79,0:01:36.10,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}viraram anúncios da Coca-Cola.
+Dialogue: 0,0:01:38.22,0:01:39.62,Default,,0,0,0,,{\fad(65,60)\an7\pos(514,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 230 0 b 242 0 252 10 252 22 l 252 36 b 252 48 242 58 230 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:38.22,0:01:39.62,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}Até {\1c&H1404BE&}estes{\1c&H221327&} aqui.
+Dialogue: 0,0:01:44.83,0:01:47.25,Default,,0,0,0,,{\fad(65,60)\an7\pos(391,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 476 0 b 488 0 498 10 498 22 l 498 36 b 498 48 488 58 476 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:44.83,0:01:47.25,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}A {\1c&H1404BE&}Emoji Coke{\1c&H221327&} dominou as redes,
+Dialogue: 0,0:01:47.93,0:01:50.22,Default,,0,0,0,,{\fad(65,60)\an7\pos(382,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 494 0 b 506 0 516 10 516 22 l 516 36 b 516 48 506 58 494 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:47.93,0:01:50.22,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}superou a média de engajamento
+Dialogue: 0,0:01:51.54,0:01:54.24,Default,,0,0,0,,{\fad(65,60)\an7\pos(443,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 372 0 b 384 0 394 10 394 22 l 394 74 b 394 86 384 96 372 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:51.54,0:01:54.24,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}e gerou mais negócios
+Dialogue: 1,0:01:51.54,0:01:54.24,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}para os nossos parceiros.
+Dialogue: 0,0:01:55.28,0:01:57.49,Default,,0,0,0,,{\fad(65,60)\an7\pos(467,572)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 324 0 b 336 0 346 10 346 22 l 346 74 b 346 86 336 96 324 96 l 22 96 b 10 96 0 86 0 74 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:55.28,0:01:57.49,Default,,0,0,0,,{\fad(65,60)\pos(640,596)\1c&H221327&}E ainda transformou
+Dialogue: 1,0:01:55.28,0:01:57.49,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}um {\1c&H1404BE&}símbolo universal{\1c&H221327&}
+Dialogue: 0,0:01:57.58,0:01:59.62,Default,,0,0,0,,{\fad(65,60)\an7\pos(385,610)\1c&HFFFFFF&\1a&H27&\p1}m 22 0 l 488 0 b 500 0 510 10 510 22 l 510 36 b 510 48 500 58 488 58 l 22 58 b 10 58 0 48 0 36 l 0 22 b 0 10 10 0 22 0
+Dialogue: 1,0:01:57.58,0:01:59.62,Default,,0,0,0,,{\fad(65,60)\pos(640,634)\1c&H221327&}em uma assinatura da {\1c&H1404BE&}Coca-Cola{\1c&H221327&}.
