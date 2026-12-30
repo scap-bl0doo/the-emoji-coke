@@ -869,13 +869,25 @@ dialog button {
     7px;
   border-radius: 50%;
 }
-.impact-art::before {
+.impact-art::before,
+.impact-art::after {
   content: "";
   position: absolute;
   inset: 21% -8%;
   transform: rotate(-38deg);
   border: 1px solid #ed514a;
   border-radius: 50%;
+}
+.impact-art::before {
+  clip-path: inset(0 0 50% 0);
+}
+.impact-art::after {
+  z-index: 1;
+  clip-path: inset(50% -5% -15%);
+  border-color: #e81920;
+  border-bottom-width: 2px;
+  filter: drop-shadow(0 2px 1px #73000a40);
+  pointer-events: none;
 }
 .impact-art img {
   position: absolute;
